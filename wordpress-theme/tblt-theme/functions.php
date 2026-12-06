@@ -154,3 +154,30 @@ add_filter('jetpack_sitemap_skip_post', function ($skip, $post) {
     }
     return $skip;
 }, 10, 2);
+
+
+/* ---- Free sample: Genesis chapters 1-5 ----
+   Everyone can read Genesis up to the "Chapter 6" heading. Past that point the text is cut on the
+   server, so non-members never receive it. Active members of ProfilePress plans 3, 4 or 5
+   (Monthly, Annual, Lifetime) and site admins see the whole book.
+   IMPORTANT: in ProfilePress, the Genesis page must NOT be covered by the members-only rule,
+   or visitors will be blocked before this code runs. */
+function tblt_is_member() {
+    if (current_user_can('manage_options')) return true;
+    if (!is_user_logged_in() || !function_exists('ppress_has_active_subscription')) return false;
+    $uid = get_current_user_id();
+    foreach (array(3, 4, 5) as $plan_id) {
+        if (ppress_has_active_subscription($uid, $plan_id)) return true;
+    }
+    return false;
+}
+
+add_filter('the_content', function ($content) {
+    if (!is_page('genesis') || !is_main_query() || !in_the_loop() || tblt_is_member()) return $content;
+    // Cut just before the heading that starts Chapter 6.
+    if (preg_match('/<(?!\/)[^>]*>\s*(?:<(?!\/)[^>]*>\s*)*Chapter\s+6\b/i', $content, $m, PREG_OFFSET_CAPTURE)) {
+        return substr($content, 0, $m[0][1]);
+    }
+    // Fail closed: if the Chapter 6 heading can't be found, show nothing rather than risk leaking the book.
+    return '<p>Join to read Genesis.</p>';
+}, 9);

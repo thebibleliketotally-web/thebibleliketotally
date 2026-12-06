@@ -1,6 +1,6 @@
 <?php
 if (!defined('ABSPATH')) exit;
-tblt_meta('The Bible, Like Totally — A Totally Chill Take on Timeless Truth', 'The entire Bible — in a totally chill, relatable voice. Verse by verse, rooted in the KJV, re-imagined in modern language. Read Obadiah free, join to read all 66 Books, or listen on YouTube.');
+tblt_meta('The Bible, Like Totally — A Totally Chill Take on Timeless Truth', 'The entire Bible — in a totally chill, relatable voice. Verse by verse, rooted in the KJV, re-imagined in modern language. Read the first 5 chapters of Genesis free, join to read all 66 Books, or listen on YouTube.');
 add_action('wp_head', function () { ?>
 <style>
   /* ── HERO ── */
@@ -366,7 +366,7 @@ get_header();
       in a voice that feels familiar, modern, and surprisingly relatable.
     </p>
     <div class="hero-buttons">
-      <a href="<?php echo esc_url(home_url('/old-testament/obadiah/')); ?>" class="btn-primary">📖 Read Obadiah Free</a>
+      <a href="<?php echo esc_url(home_url('/old-testament/genesis/')); ?>" class="btn-primary">📖 Read Genesis 1–5 Free</a>
       <a href="https://www.youtube.com/@TheBibleLikeTotally" target="_blank" class="btn-ghost yt-solid">🎧 Listen on YouTube</a>
     </div>
     <div class="hero-stats">
@@ -399,7 +399,7 @@ get_header();
   <div class="trust-item"><span class="icon">🌊</span> Modern Language</div>
   <div class="trust-item"><span class="icon">🎧</span> Audio on <a class="yt-pill" href="https://www.youtube.com/@TheBibleLikeTotally" target="_blank" rel="noopener">YouTube</a></div>
   <div class="trust-item"><span class="icon">✝️</span> Respectful &amp; Sincere</div>
-  <div class="trust-item"><span class="icon">💛</span> Free Sample: Obadiah</div>
+  <div class="trust-item"><span class="icon">💛</span> Free Sample: Genesis 1–5</div>
 </div>
 
 <!-- ABOUT SECTION -->

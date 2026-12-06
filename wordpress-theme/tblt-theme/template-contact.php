@@ -382,7 +382,7 @@ get_header();
         <h3>Quick Answers</h3>
         <div class="faq-item">
           <h4>Is it free?</h4>
-          <p>Browsing the site and our <a class="yt-pill" href="https://www.youtube.com/@TheBibleLikeTotally" target="_blank" rel="noopener">YouTube</a> channel is free, and Obadiah is free to read as a sample. Reading the full text of all 66 Books on the website takes a membership: $6.60/month, $66/year, or $166 lifetime.</p>
+          <p>Browsing the site and our <a class="yt-pill" href="https://www.youtube.com/@TheBibleLikeTotally" target="_blank" rel="noopener">YouTube</a> channel is free, and the first 5 chapters of Genesis are free to read as a sample. Reading the full text of all 66 Books on the website takes a membership: $6.60/month, $66/year, or $166 lifetime.</p>
         </div>
         <div class="faq-item">
           <h4>Can I use this in my church or ministry?</h4>
@@ -409,7 +409,7 @@ get_header();
       "God totally loved the world so much that he gave his one and only Son, so that anyone who, like, believes in him will not perish but will have everlasting forever life, bro."
     </blockquote>
     <span class="cite">John 3:16</span>
-    <a href="<?php echo esc_url(home_url('/old-testament/obadiah/')); ?>" class="btn-white">📖 Read Obadiah Free</a>
+    <a href="<?php echo esc_url(home_url('/old-testament/genesis/')); ?>" class="btn-white">📖 Read Genesis 1–5 Free</a>
   </div>
 </section>
 

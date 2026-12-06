@@ -268,7 +268,7 @@ get_header();
           <li>Accept responsibility for all activity under your account</li>
         </ul>
         <p>Accounts are for individual use only and may not be shared.</p>
-        <p>The Book of Obadiah is available to read free, without an account, as a sample. The full text of all other Books is available only to members with an active paid plan.</p>
+        <p>Chapters 1 through 5 of the Book of Genesis are available to read free, without an account, as a sample. The full text of Genesis from Chapter 6 onward, and of all other Books, is available only to members with an active paid plan.</p>
       </div>
 
       <div class="legal-section" id="subscriptions">
