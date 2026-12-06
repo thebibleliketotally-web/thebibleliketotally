@@ -3,7 +3,7 @@
   <div class="footer-top">
     <div class="footer-brand">
       <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/logo.png" alt="The Bible, Like Totally">
-      <p>A creative, respectful re-imagining of Scripture — blending modern language with timeless truth to help people reconnect with God's Word.</p>
+      <p>Scripture for real life. Real truth with a totally chill vibe and it's like, God's Word feels like it's talking to you.</p>
       <div class="footer-social">
         <a href="https://www.facebook.com/thebible.liketotally/" target="_blank" class="social-btn" title="Facebook">📘</a>
         <a href="https://www.instagram.com/thebible_liketotally/" target="_blank" class="social-btn" title="Instagram">📸</a>

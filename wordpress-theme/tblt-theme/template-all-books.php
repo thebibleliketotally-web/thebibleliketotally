@@ -3,7 +3,7 @@
  * Template Name: All Books (TBLT)
  */
 if (!defined('ABSPATH')) exit;
-tblt_meta('All 66 Books of the Bible — The Bible, Like Totally', 'All 66 Books of the Bible in modern language — Old Testament and New Testament. Browse every Book, read Obadiah free, and join to read the full text.');
+tblt_meta('All 66 Books of the Bible — The Bible, Like Totally', 'All 66 Books of the Bible in modern language — Old Testament and New Testament. Browse every Book, read the first 5 chapters of Genesis free, and join to read the full text.');
 add_action('wp_head', function () { ?>
 <style>
   /* SEARCH BAR */
