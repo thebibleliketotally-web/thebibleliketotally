@@ -3,7 +3,7 @@ Theme Name: The Bible, Like Totally
 Theme URI: https://thebibleliketotally.com
 Author: The Bible, Like Totally
 Description: Custom theme that matches the GitHub-designed site (navy / teal / amber, Playfair Display + Nunito). Works with ProfilePress membership pages.
-Version: 1.0.28
+Version: 1.0.29
 Requires at least: 6.0
 Requires PHP: 7.4
 Text Domain: tblt
@@ -958,3 +958,15 @@ body input[type=checkbox].pp-form-field.login-remember{
 .hdr-panel .hdr-acc-list a { padding: 7px 10px; font-size: 14px; border-radius: 8px; break-inside: avoid; }
 .hdr-panel .hdr-acc-list a:hover { background: var(--white); }
 .hdr-panel-menu { width: 300px; }
+
+/* ── Genesis free-sample blurred preview (placeholder text, not real chapters) ── */
+.tblt-locked{position:relative;margin-top:8px;min-height:420px;max-height:460px;overflow:hidden}
+.tblt-locked-text{filter:blur(7px);-webkit-user-select:none;user-select:none;pointer-events:none;opacity:.9}
+.tblt-locked::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(to bottom,rgba(255,255,255,.05) 0%,rgba(255,255,255,.75) 55%,#fff 95%)}
+.tblt-locked-cta{position:absolute;z-index:2;left:50%;top:50%;transform:translate(-50%,-50%);width:min(92%,520px);padding:28px 26px;border-radius:18px;background:var(--navy);color:#fff;text-align:center;box-shadow:0 18px 50px rgba(27,42,74,.35)}
+.tblt-locked-cta h3{font-family:'Playfair Display',serif;color:#fff;margin:0 0 8px;font-size:1.5rem}
+.tblt-locked-cta p{color:rgba(255,255,255,.8);margin:0 auto 16px;max-width:440px}
+.tblt-locked-cta p.tblt-locked-login{margin:14px 0 0;font-size:.92rem}
+.tblt-page-inner .tblt-locked-cta a{color:#fff}
+.tblt-page-inner .tblt-locked-cta a.tblt-sample-btn{color:#fff}
+@media(max-width:600px){.tblt-locked{min-height:460px;max-height:500px}.tblt-locked-cta{padding:22px 18px}}
