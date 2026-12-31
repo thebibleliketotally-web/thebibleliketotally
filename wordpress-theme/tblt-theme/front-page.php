@@ -107,20 +107,22 @@ add_action('wp_head', function () { ?>
   .hero-visual {
     position: absolute;
     right: 60px;
-    top: 50%;
-    transform: translateY(-50%);
+    top: 0;
+    bottom: 0;
     z-index: 2;
     animation: fadeInRight 1s ease 0.3s both;
     display: flex;
     flex-direction: column;
-    gap: 22px;
+    justify-content: center;
+    gap: 20px;
+    padding: 24px 0;
   }
   .verse-card {
     background: rgba(255,255,255,0.06);
     backdrop-filter: blur(20px);
     border: 1px solid rgba(255,255,255,0.1);
     border-radius: 24px;
-    padding: 38px 42px;
+    padding: 28px 34px;
     max-width: 400px;
     position: relative;
   }
@@ -138,11 +140,11 @@ add_action('wp_head', function () { ?>
   }
   .verse-card p {
     font-family: 'Playfair Display', serif;
-    font-size: 18px;
+    font-size: 17px;
     font-style: italic;
     color: var(--white);
-    line-height: 1.65;
-    margin-bottom: 18px;
+    line-height: 1.6;
+    margin-bottom: 14px;
   }
   .verse-card .verse-ref {
     font-family: 'Dancing Script', cursive;
