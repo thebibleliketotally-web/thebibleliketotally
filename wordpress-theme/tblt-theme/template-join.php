@@ -40,6 +40,9 @@ add_action('wp_head', function () { ?>
     margin-bottom: 16px;
   }
   .pricing-hero h1 em { color: var(--teal); font-style: italic; }
+  .pricing-hero .free-sample-line { font-size: 14px; color: rgba(255,255,255,0.7); margin-top: 14px; }
+  .pricing-hero .free-sample-line a { color: #5fd9c9; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+  .pricing-hero .free-sample-line a:hover { color: #fff; }
   .pricing-hero p {
     font-size: 18px;
     color: rgba(255,255,255,0.75);
@@ -363,6 +366,7 @@ get_header();
     <h1>Join <em>The Bible,<br>Like Totally</em></h1>
     <span class="pricing-tagline">A totally chill take on timeless truth.</span>
     <p>Get full access to all 66 Books of the Bible in a modern, relatable voice that finally makes Scripture click. Choose the plan that works for you.</p>
+    <p class="free-sample-line">Not sure yet? <a href="<?php echo esc_url(home_url('/old-testament/genesis/')); ?>">Read Genesis 1–5 free</a> first, no account needed.</p>
   </div>
 </div>
 
