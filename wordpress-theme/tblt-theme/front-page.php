@@ -111,6 +111,9 @@ add_action('wp_head', function () { ?>
     transform: translateY(-50%);
     z-index: 2;
     animation: fadeInRight 1s ease 0.3s both;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
   }
   .verse-card {
     background: rgba(255,255,255,0.06);
@@ -385,6 +388,11 @@ get_header();
     </div>
   </div>
   <div class="hero-visual">
+    <div class="verse-card">
+      <span class="verse-tag">Featured Verse</span>
+      <p>"The LORD is, like, totally my shepherd — so I’m not gonna be wanting for anything. … Surely goodness and mercy are gonna be, like, following me around every single day of my life — and I’m gonna dwell in the house of the LORD forever."</p>
+      <span class="verse-ref">Psalm 23:1, 6</span>
+    </div>
     <div class="verse-card">
       <span class="verse-tag">Featured Verse</span>
       <p>"God totally loved the world so much that he gave his one and only Son, so that anyone who, like, believes in him will not perish but will have everlasting forever life, bro."</p>
