@@ -413,7 +413,7 @@ get_header();
         <li><span class="check">✅</span> Full access to all 66 Books</li>
         <li><span class="check">✅</span> Old Testament &amp; New Testament</li>
         <li><span class="check">✅</span> New content as it drops</li>
-        <li><span class="check">✅</span> Save 16% vs monthly</li>
+        <li><span class="check">✅</span> Save over $13 vs monthly</li>
       </ul>
       <a href="<?php echo esc_url(home_url('/')); ?>checkout/?plan=4" class="plan-cta teal">Get Annual Access →</a>
     </div>
@@ -439,15 +439,6 @@ get_header();
       <a href="<?php echo esc_url(home_url('/')); ?>checkout/?plan=5" class="plan-cta navy">Get Lifetime Access →</a>
     </div>
 
-  </div>
-
-  <!-- GUARANTEE -->
-  <div class="guarantee-bar">
-    <span class="guarantee-icon">🛡️</span>
-    <div class="guarantee-text">
-      <h4>15-Day Money Back Guarantee on Annual Plans</h4>
-      <p>Not feeling it? Request a full refund within 15 days of purchase — no questions asked. We want you here because you love it, not because you feel stuck.</p>
-    </div>
   </div>
 
 </section>
@@ -494,12 +485,8 @@ get_header();
       <p>Yes — monthly and annual subscriptions can be canceled at any time from your account page. You keep access until the end of your current billing period.</p>
     </div>
     <div class="faq-item">
-      <h4>What does the 15-day guarantee cover?</h4>
-      <p>Annual subscriptions come with a full 15-day money back guarantee. If you are not satisfied for any reason within 15 days we will refund you completely.</p>
-    </div>
-    <div class="faq-item">
       <h4>Is my payment secure?</h4>
-      <p>Yes — you can pay by card, Apple Pay, Google Pay or PayPal, and all payments are processed securely by Stripe and PayPal. We never store your card information on our servers.</p>
+      <p>Yes — you can pay by card, Apple Pay or Google Pay, and all payments are processed securely by Stripe. We never store your card information on our servers.</p>
     </div>
     <div class="faq-item">
       <h4>What translation is this based on?</h4>
