@@ -286,6 +286,23 @@ add_action('wp_head', function () { ?>
   .guarantee-text h4 { font-size: 15px; font-weight: 800; color: var(--navy); margin-bottom: 4px; }
   .guarantee-text p { font-size: 13px; color: var(--text-muted); line-height: 1.6; margin: 0; }
 
+  /* VOICE SAMPLE */
+  .voice-section { padding: 72px 24px; background: #fff; text-align: center; }
+  .voice-inner { max-width: 960px; margin: 0 auto; }
+  .voice-section h2 { font-family: 'Playfair Display', serif; font-size: 34px; color: var(--navy); margin-bottom: 8px; }
+  .voice-section h2 em { color: var(--teal); font-style: italic; }
+  .voice-sub { font-size: 15px; color: var(--text-muted); margin: 0 0 32px; }
+  .voice-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; text-align: left; }
+  .voice-card { border-radius: 16px; padding: 28px; border: 1px solid #e3e0d8; background: #fff; }
+  .voice-card.tblt { background: var(--light-teal, #E8F7F5); border: 2px solid var(--teal); }
+  .voice-label { font-size: 11px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; color: var(--text-muted); margin-bottom: 14px; }
+  .voice-card.tblt .voice-label { color: var(--teal); }
+  .voice-card p { font-size: 16px; line-height: 1.7; color: var(--text, #2C3E50); margin: 0 0 14px; }
+  .voice-card p:last-child { margin-bottom: 0; }
+  .voice-ref { display: block; font-size: 12px; color: var(--text-muted); margin-top: 4px; }
+  .voice-close { margin: 28px 0 0; font-size: 15px; color: var(--navy); font-weight: 600; }
+  .voice-close a { color: var(--teal); font-weight: 700; }
+
   /* WHAT YOU GET */
   .what-section {
     background: var(--white);
@@ -352,6 +369,9 @@ add_action('wp_head', function () { ?>
     .pricing-hero { padding: 60px 24px; }
     .pricing-section { padding: 60px 24px; }
     .what-section { padding: 60px 24px; }
+    .voice-section { padding: 56px 20px; }
+    .voice-grid { grid-template-columns: 1fr; }
+    .voice-section h2 { font-size: 28px; }
     .faq-section { padding: 60px 24px; }
     .guarantee-bar { flex-direction: column; text-align: center; }
   }
@@ -445,6 +465,27 @@ get_header();
 
   </div>
 
+</section>
+
+<!-- VOICE SAMPLE -->
+<section class="voice-section fade-in">
+  <div class="voice-inner">
+    <h2>Hear the <em>difference</em></h2>
+    <p class="voice-sub">Same verses. Totally different vibe.</p>
+    <div class="voice-grid">
+      <div class="voice-card">
+        <div class="voice-label">The KJV</div>
+        <p>“In the beginning God created the heaven and the earth.”<span class="voice-ref">Genesis 1:1</span></p>
+        <p>“And God said, Let there be light: and there was light.”<span class="voice-ref">Genesis 1:3</span></p>
+      </div>
+      <div class="voice-card tblt">
+        <div class="voice-label">The Bible, Like Totally</div>
+        <p>“So, like, in the beginning, God, you know, totally created the heavens and the earth.”</p>
+        <p>“Then God was all, ‘Let there be light,’ and boom, there was light.”</p>
+      </div>
+    </div>
+    <p class="voice-close">Every verse of all 66 Books, rooted in the KJV. Totally yours to read. <a href="<?php echo esc_url(home_url('/old-testament/genesis/')); ?>">Read Genesis 1–5 free →</a></p>
+  </div>
 </section>
 
 <!-- WHAT YOU GET -->
